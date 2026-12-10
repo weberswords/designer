@@ -1,7 +1,7 @@
 {
   "name": "designer",
   "description": "Foundational designer skills: detect a project's existing design system, honor its vibe instead of homogenizing it, build the project its own system when it has none, audit an existing one for consistency, apply UX principles, and work from a brand kit. No house style — every project gets its own, integrated into its repo.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": {
     "name": "studio w labs",
     "email": "webs@studiowlabs.com"
