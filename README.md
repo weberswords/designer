@@ -29,6 +29,7 @@ This repo is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/
 - **`design-audit`** — when a system already exists, checks quality and consistency: consistent corner rounding, on-scale values, real hierarchy, no boxes-in-boxes.
 - **`ux-principles`** — style-agnostic usability, accessibility, and interaction fundamentals (+ a full `ux-principles.md` checklist).
 - **`brand-kit`** — capture, define, and apply a project's brand identity (+ a `brand-kit-template.md`). It can also interview you one question at a time and write the kit from your answers.
+- **`logo-and-wordmark`**: develop a brand's logo and wordmark through a one-question-at-a-time interview and rounds of drawn sketches, then ship the mark, wordmark, lockups, light and dark versions, favicons, app icons, and usage rules into the brand's own home. Inherits color and type from the brand kit.
 - **`copy-that-moves`** — punch up flat, sterile, tech-bro, or "AI-sounding" copy into writing with a pulse, using Octalysis core drives, Paul Arden's nerve, and the surprise of classic advertising — all inside the project's own brand voice, never a house style.
 - **`design-jam`** — facilitate a fast, structured ideation session that generates several interface concepts for a piece of work the product steward has already decided, then converges on one against a rubric grounded in the project's own system. Diverges before it commits, so the interface is a chosen direction, not the first idea. Pairs with `product-steward`, which supplies the brief.
 
@@ -92,6 +93,7 @@ Once installed, just do design work — the skills activate by description. Or i
 - `/designer:design-audit` to check an existing system for consistency and quality.
 - `/designer:ux-principles` to review an interface against the fundamentals.
 - `/designer:brand-kit` to capture or apply a project's identity.
+- `/designer:logo-and-wordmark` to develop a brand's logo, wordmark, and favicons.
 
 A typical run: add your project repo alongside `designer` in a Claude Code session, then let designer detect what's there, read the vibe, and either build the project its own system or audit the one it has — writing everything into your project's repo.
 
